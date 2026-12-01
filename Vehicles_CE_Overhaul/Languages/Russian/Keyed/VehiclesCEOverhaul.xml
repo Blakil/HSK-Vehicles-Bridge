@@ -133,4 +133,7 @@
   <VCEO_APS_Inspect>КАЗ: зарядов {0}/{1}</VCEO_APS_Inspect>
   <VCEO_APS_Off>(выкл.)</VCEO_APS_Off>
 
+  <VCEO_ModOrder_Title>Vehicles CE Overhaul: неверный порядок модов</VCEO_ModOrder_Title>
+  <VCEO_ModOrder_Text>Поддержка техники в Combat Extended не загрузилась.\n\nНа RimWorld 1.7 Vehicle Framework должен стоять ВЫШЕ Combat Extended в списке модов. Сейчас Vehicle Framework — №{0}, Combat Extended — №{1}.\n\nПока это не исправлено, пушки и ракетные установки техники не заряжаются, а другие моды на технику могут сломаться. Откройте «Моды», перетащите Vehicle Framework выше Combat Extended и перезапустите игру.</VCEO_ModOrder_Text>
+
 </LanguageData>

@@ -133,4 +133,8 @@
   <VCEO_APS_Inspect>Active protection: {0}/{1} charges</VCEO_APS_Inspect>
   <VCEO_APS_Off>(off)</VCEO_APS_Off>
 
+  <!-- RimWorld 1.7: Combat Extended above Vehicle Framework breaks CE's vehicle support (ModOrderCheck.cs) -->
+  <VCEO_ModOrder_Title>Vehicles CE Overhaul: wrong mod order</VCEO_ModOrder_Title>
+  <VCEO_ModOrder_Text>Combat Extended's vehicle support did not load.\n\nOn RimWorld 1.7 Vehicle Framework must be ABOVE Combat Extended in the mod list. Now Vehicle Framework is #{0} and Combat Extended is #{1}.\n\nUntil this is fixed, vehicle cannons and rocket launchers load no ammo, and other vehicle mods may break. Open Mods, drag Vehicle Framework above Combat Extended and restart the game.</VCEO_ModOrder_Text>
+
 </LanguageData>

@@ -1,11 +1,14 @@
 # HSK Vehicles Bridge
 
-![RimWorld](https://img.shields.io/badge/RimWorld-1.5%20%7C%201.6-3c6bbc?style=for-the-badge)
+![RimWorld](https://img.shields.io/badge/RimWorld-1.5%20%7C%201.6%20%7C%201.7-3c6bbc?style=for-the-badge)
 [![Steam Workshop](https://img.shields.io/badge/core_on-Steam_Workshop-1b2838?style=for-the-badge&logo=steam)](https://steamcommunity.com/sharedfiles/filedetails/?id=3836521434)
 
 ![Preview](Vehicles_CE_Overhaul/About/Preview.png)
 
 **English** | [Русский](#русский)
+
+> [!WARNING]
+> **W A R N I N G · RimWorld 1.7: Vehicle Framework must be ABOVE Combat Extended in the mod list** (official Combat Extended). Otherwise Combat Extended's vehicle support does not load and vehicle cannons get no ammo; the core then shows a warning window.
 
 > [!CAUTION]
 > **Alpha, being tested.** Things may still break. Found a problem? Open an [issue](https://github.com/Blakil/HSK-Vehicles-Bridge/issues), see Bugs below.
@@ -79,7 +82,7 @@ Each part loads only when its addon is active. Late-game parts (ceramite plate, 
 1. Download: **Code → Download ZIP**.
 2. Copy both folders, `Vehicles_CE_Overhaul` and `HSK_Vehicles_Bridge`, into `RimWorld/Mods`.
    On Steam you can subscribe to Vehicles CE Overhaul on the Workshop instead and copy only `HSK_Vehicles_Bridge`. Do not keep two copies of the core: the game will report a duplicate packageId.
-3. Mod list: both go below HSK, Vehicle Framework and your vehicle mods, first Vehicles CE Overhaul, then HSK Vehicles Bridge. Auto-sort puts them in place.
+3. Mod list: both go below HSK, Vehicle Framework and your vehicle mods, first Vehicles CE Overhaul, then HSK Vehicles Bridge. Auto-sort puts them in place. RimWorld 1.7 with the official Combat Extended: Vehicle Framework above Combat Extended.
 4. Updating: delete the old folders first, then copy the new ones, so removed files do not stay behind.
 
 Safe to add to a running game. Do not remove mid-game: some vehicles change structure (extra armor plates) and break in that save.
@@ -90,7 +93,7 @@ Settings: *Options → Mod settings → Vehicles CE Overhaul*.
 Open an [issue](https://github.com/Blakil/HSK-Vehicles-Bridge/issues) with:
 - what happened and what you expected;
 - which vehicle and which vehicle mods you use;
-- your log: `Player.log` from `%USERPROFILE%\AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\`, uploaded to [pastebin.com](https://pastebin.com) or [gist.github.com](https://gist.github.com).
+- your log: `Player.log` from `%USERPROFILE%\AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\` (on 1.7 in its `Logs` folder), uploaded to [pastebin.com](https://pastebin.com) or [gist.github.com](https://gist.github.com).
 
 ## Modders
 
@@ -107,6 +110,9 @@ License: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) for the
 # Русский
 
 [English](#hsk-vehicles-bridge) | **Русский**
+
+> [!WARNING]
+> **В Н И М А Н И Е · RimWorld 1.7: Vehicle Framework должен стоять ВЫШЕ Combat Extended в списке модов** (официальный Combat Extended). Иначе поддержка техники в Combat Extended не загрузится и пушки машин останутся без снарядов; ядро тогда покажет окно с предупреждением.
 
 > [!CAUTION]
 > **Альфа-версия, идёт тестирование.** Что-то может ломаться. Нашли проблему? Создайте [issue](https://github.com/Blakil/HSK-Vehicles-Bridge/issues), см. раздел «Баги».
@@ -178,7 +184,7 @@ License: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) for the
 1. Скачать: **Code → Download ZIP**.
 2. Скопировать обе папки, `Vehicles_CE_Overhaul` и `HSK_Vehicles_Bridge`, в `RimWorld/Mods`.
    В Steam ядро можно вместо этого взять подпиской в Мастерской и скопировать только `HSK_Vehicles_Bridge`. Две копии ядра одновременно не держите: игра пожалуется на повтор packageId.
-3. Список модов: оба ниже HSK, Vehicle Framework и модов на технику, сначала Vehicles CE Overhaul, потом HSK Vehicles Bridge. Автосортировка ставит их правильно.
+3. Список модов: оба ниже HSK, Vehicle Framework и модов на технику, сначала Vehicles CE Overhaul, потом HSK Vehicles Bridge. Автосортировка ставит их правильно. RimWorld 1.7 с официальным Combat Extended: Vehicle Framework выше Combat Extended.
 4. Обновление: сначала удалить старые папки, потом скопировать новые, чтобы не остались удалённые файлы.
 
 Можно добавить в идущую игру. Не удаляйте посреди игры: у части машин меняется устройство (дополнительные бронеплиты), и в таком сейве они ломаются.
@@ -189,7 +195,7 @@ License: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) for the
 Создайте [issue](https://github.com/Blakil/HSK-Vehicles-Bridge/issues):
 - что случилось и что ожидали;
 - какая машина и какие моды на технику стоят;
-- лог: `Player.log` из `%USERPROFILE%\AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\`, залитый на [pastebin.com](https://pastebin.com) или [gist.github.com](https://gist.github.com).
+- лог: `Player.log` из `%USERPROFILE%\AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\` (на 1.7 — в папке `Logs`), залитый на [pastebin.com](https://pastebin.com) или [gist.github.com](https://gist.github.com).
 
 ## Мододелам
 
